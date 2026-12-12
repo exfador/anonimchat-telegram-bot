@@ -1,17 +1,21 @@
-# Telegram Q&A bot with aiogram 3
+![Telegram Q&A](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-anonimchat-telegram-bot.png)
 
-Share a question link, receive questions in Telegram and reply through the bot.
+# Questions and replies in Telegram
+
+Share your question link. A reader opens it and sends a question. You receive it in Telegram and can reply through the bot.
 
 > [!IMPORTANT]
-> Senders can be identified. VIP users can see who asked a question, and the bot logs questions and replies. Tell participants about this before sharing a link.
+> **Questions are not anonymous.** VIP users can see who asked a question. The bot also logs questions and replies. Tell readers before sharing a link.
 
-## How it works
+## Who sees what?
 
-The [message handlers](handlers.py) route incoming questions to the recipient and deliver replies. Administrators can manage VIP access, view user counts, check response time and send announcements.
+- **Readers** use the link to send questions and receive replies.
+- **Recipients** answer in Telegram. VIP access also reveals sender identities.
+- **Administrators** manage VIP access, view user counts, check response time and send announcements.
 
-## Components
+## Code map
 
-[Bot entry point](bot.py) · [Database](database.py) · [Conversation states](states.py)
+[Message routing](handlers.py) · [Conversation states](states.py) · [Database](database.py) · [Bot entry point](bot.py)
 
 The bot uses Python, aiogram 3, aiomysql, requests and ping3.
 
