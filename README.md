@@ -15,8 +15,8 @@ Share your question link. A reader opens it and sends a question. You receive it
 
 ## Code map
 
-[<kbd>Message routing</kbd>](handlers.py) · [<kbd>Conversation states</kbd>](states.py) · [<kbd>Database</kbd>](database.py) · [<kbd>Bot entry point</kbd>](bot.py)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-message-routing-d13c.svg" alt="Message routing" align="middle">](handlers.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-conversation-states-e74f.svg" alt="Conversation states" align="middle">](states.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-database-8834.svg" alt="Database" align="middle">](database.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-bot-entry-point-f241.svg" alt="Bot entry point" align="middle">](bot.py)
 
 The bot uses Python, aiogram 3, aiomysql, requests and ping3.
 
-[<kbd>Author</kbd>](https://t.me/exfador) · [<kbd>Telegram channel</kbd>](https://t.me/naumov_glav)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-author-5506.svg" alt="Author" align="middle">](https://t.me/exfador) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-telegram-channel-47fd.svg" alt="Telegram channel" align="middle">](https://t.me/naumov_glav)
