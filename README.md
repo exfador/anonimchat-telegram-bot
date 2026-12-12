@@ -15,8 +15,8 @@ Share your question link. A reader opens it and sends a question. You receive it
 
 ## Code map
 
-[Message routing](handlers.py) · [Conversation states](states.py) · [Database](database.py) · [Bot entry point](bot.py)
+[<kbd>Message routing</kbd>](handlers.py) · [<kbd>Conversation states</kbd>](states.py) · [<kbd>Database</kbd>](database.py) · [<kbd>Bot entry point</kbd>](bot.py)
 
 The bot uses Python, aiogram 3, aiomysql, requests and ping3.
 
-[Author](https://t.me/exfador) · [Telegram channel](https://t.me/naumov_glav)
+[<kbd>Author</kbd>](https://t.me/exfador) · [<kbd>Telegram channel</kbd>](https://t.me/naumov_glav)
