@@ -1,5 +1,3 @@
-![Telegram Q&A](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-anonimchat-telegram-bot.png)
-
 # Questions and replies in Telegram
 
 Share your question link. A reader opens it and sends a question. You receive it in Telegram and can reply through the bot.
